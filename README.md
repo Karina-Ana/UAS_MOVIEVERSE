@@ -1,4 +1,4 @@
-# 🎬 MOVIEVERSE (UAS Edition)
+# 🎬 MOVIEVERSE (UAS)
 
 **MOVIEVERSE** adalah aplikasi portal katalog, informasi, dan ulasan film berbasis mobile yang dikembangkan menggunakan **Flutter** dan **Dart**. Aplikasi ini dirancang secara modern dengan tema gelap sinematik (*cinematic pure black theme*), menghadirkan informasi film secara *real-time* dari REST API, pencarian live, pemfilteran dinamis, penilaian ulasan & rating komunitas, penyimpanan favorit per akun, serta dukungan multi-bahasa yang dapat berganti secara *real-time*.
 
