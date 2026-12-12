@@ -1,159 +1,104 @@
 # 🎬 MOVIEVERSE (UAS Edition)
 
-**MOVIEVERSE** adalah aplikasi portal katalog, informasi, dan ulasan film berbasis mobile yang dikembangkan menggunakan **Flutter** dan **Dart**. Aplikasi ini dirancang secara modern dengan tema gelap sinematik (*cinematic pure black theme*), menghadirkan informasi film secara *real-time* dari REST API, pencarian live, pemfilteran dinamis, penilaian ulasan & rating komunitas, penyimpanan favorit per akun, serta dukungan multi-bahasa yang dapat berganti secara *real-time*.
+**MOVIEVERSE** adalah aplikasi portal katalog, informasi, dan ulasan film berbasis mobile yang dikembangkan menggunakan **Flutter** dan **Dart**. Aplikasi ini dirancang dengan antarmuka sinematik hitam murni (*cinematic pure black theme*), menyajikan informasi film secara *real-time* dari REST API, fitur pencarian live, pemfilteran dinamis, penilaian ulasan & rating bintang, penyimpanan favorit per akun, serta dukungan multi-bahasa yang dapat berganti secara *real-time*.
 
 ---
 
-## ✨ Fitur Utama Aplikasi (Versi UAS)
+## ✨ Fitur Utama Aplikasi
 
-- **🚀 Splash Screen Animasi** — Tampilan pembuka aplikasi (*loading screen*) dengan logo resmi animasi MOVIEVERSE dan pendaran warna neon sinematik.
-- **🔐 Autentikasi Pengguna (Login & Register)** — Sistem masuk dan pendaftaran akun baru berbasis email/username dan kata sandi dengan validasi keamanan.
-- **🎯 Floating Glassmorphic Navigation Bar** — Bilah navigasi melayang berbentuk kapsul 3-tab (*Home, Favorit, Profil*) dengan efek *frosted glass* dan pendaran indikator aktif Cyan Neon.
-- **🎠 Hero Carousel Banner** — Banner gambar film unggulan terbaru yang memutar otomatis (*auto-sliding banner*).
-- **🏷️ Quick Genre Filter Chips** — Baris filter genre cepat mendatar di halaman utama yang dapat diklik langsung.
-- **🗂️ Panel Side Drawer Filter** — Pemfilteran mendalam berdasarkan:
-  - `Sort By` — *Popular*, *Top Rated*, dan *Title A–Z*.
-  - `Genre` — Pilihan genre film lengkap dari API.
-  - `Release Year` — Pilihan tahun rilis spesifik dan opsi `≤ 2016`.
-  - `Country of Origin` — Negara asal pembuat film.
-- **🎬 Detail Film & Trailer YouTube** — Menyajikan informasi film lengkap (durasi, tahun, negara, bahasa, sertifikasi usia, penghargaan, penulis, popularitas) serta tombol pemutar trailer YouTube.
-- **🎭 Foto Asli Cast & Integrasi Google Search** — Menampilkan foto wajah asli para pemain (*Cast*) yang diambil secara otomatis dari API Wikipedia. Diklik untuk langsung membuka profil informasi aktor di Google.
-- **⭐ Sistem Ulasan & Rating Komunitas** — Pengguna dapat memberikan penilaian rating 1–5 bintang, menuliskan ulasan, serta mengelola dan menghapus riwayat ulasan pribadi.
-- **❤️ Manajemen Film Favorit** — Menyimpan film favorit spesifik per akun pengguna dengan fitur pencarian lokal di antara film yang tersimpan.
-- **👤 Pengaturan Profil & Foto (Kamera, Galeri, Preset)** — Pengguna dapat memperbarui username, mengubah password, dan memilih foto profil dari **Kamera HP**, **Galeri**, atau **Preset Avatar**.
-- **🌐 Pengaturan Multi-Bahasa (Real-Time)** — Dukungan 4 bahasa utama (**Bahasa Indonesia 🇮🇩, English 🇺🇸, 日本語 🇯🇵, 한국어 🇰🇷**) yang dapat berganti secara instan di seluruh layar tanpa menutup aplikasi.
-- **🔔 Top Floating Toast Notification** — Notifikasi melayang di bagian atas layar untuk memberikan konfirmasi aksi secara elegan.
-- **✨ Shimmer Skeleton Loading** — Indikator pemuatan bentuk rangka saat mengambil data dari API.
+- **🚀 Splash Screen & Autentikasi Akun** — Tampilan pembuka dengan logo animasi MOVIEVERSE serta sistem Login & Register berbasis email/username dan kata sandi.
+- **🎯 Floating Glassmorphic Nav Bar** — Bilah navigasi kapsul melayang 3-tab (*Home, Favorit, Profil*) dengan pendaran indikator aktif Cyan Neon.
+- **🎠 Hero Carousel Banner & Quick Filter** — Banner film unggulan terbaru yang memutar otomatis dan pilihan chip genre cepat.
+- **🗂️ Panel Side Drawer Filter** — Pemfilteran mendalam berdasarkan Urutan (*Popular, Top Rated, A–Z*), Genre, Tahun Rilis (`≤ 2016`), dan Negara Asal.
+- **🎬 Detail Film & Trailer YouTube** — Menyajikan informasi film rinci (durasi, rilis, negara, bahasa, sertifikasi usia, penghargaan, penulis) dan tombol trailer YouTube.
+- **🎭 Foto Asli Cast & Google Search** — Menampilkan foto wajah asli para pemain (*Cast*) dari API Wikipedia dan akses cepat ke pencarian Google Aktor.
+- **⭐ Ulasan & Rating Komunitas** — Formulir penilaian rating 1–5 bintang, penulisan ulasan, dan pengelolaan riwayat ulasan pribadi.
+- **❤️ Manajemen Film Favorit** — Menyimpan koleksi film favorit per akun dengan pencarian lokal interaktif.
+- **👤 Pengaturan Profil & Foto (Kamera, Galeri, Preset)** — Memperbarui nama pengguna, kata sandi, dan foto profil dari Kamera HP, Galeri, atau Preset Avatar.
+- **🌐 Multi-Bahasa Real-Time** — Dukungan 4 bahasa utama (**Bahasa Indonesia 🇮🇩, English 🇺🇸, 日本語 🇯🇵, 한국어 🇰🇷**) tanpa perlu memuat ulang aplikasi.
+- **🔔 Top Toast & Shimmer Loading** — Notifikasi melayang di atas layar dan indikator kerangka pemuatan (*skeleton loading*).
 
 ---
 
-## 📸 Tangkapan Layar Aplikasi
+## 📸 Garis Besar Tampilan Aplikasi
 
-### 1. Halaman Splash Screen
-Menampilkan logo animasi resmi MOVIEVERSE saat aplikasi pertama kali dijalankan.
+---
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Splash Screen & Logo MOVIEVERSE]
-*Keterangan: Tempatkan gambar screenshot tampilan Splash Screen di sini.*
-================================================================================
-```
+### 1. Autentikasi & Splash Screen
 
-### 2. Halaman Login (Masuk Akun)
-Menampilkan formulir masuk akun dengan isian Email/Username dan Password.
+Menampilkan halaman pembuka (*Splash Screen*) dengan logo animasi MOVIEVERSE serta formulir masuk (*Login*) dan pendaftaran akun baru (*Register*).
+
+<div align="center">
 
 ```text
 ================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Login / Masuk Akun]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Login di sini.*
+[TEMPAT TANGKAPAN LAYAR 1: Autentikasi & Splash Screen]
+*Keterangan: Tempatkan gambar screenshot Splash Screen / Login / Register di sini.*
+*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Autentikasi" />*
 ================================================================================
 ```
 
-### 3. Halaman Registrasi (Daftar Akun Baru)
-Menampilkan formulir pendaftaran akun baru dengan validasi isian data pengguna.
+</div>
+
+---
+
+### 2. Halaman Utama (Home) & Filter Katalog
+
+Menampilkan Hero Carousel Banner film unggulan, chip genre cepat, katalog film, bilah navigasi melayang (*Floating Nav Bar*), dan panel samping *Side Drawer Filter*.
+
+<div align="center">
 
 ```text
 ================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Registrasi Akun Baru]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Register di sini.*
+[TEMPAT TANGKAPAN LAYAR 2: Halaman Utama (Home) & Panel Filter]
+*Keterangan: Tempatkan gambar screenshot Halaman Home & Side Drawer Filter di sini.*
+*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Home & Filter" />*
 ================================================================================
 ```
 
-### 4. Halaman Utama (Home) & Floating Nav Bar
-Menampilkan Hero Banner Carousel, Quick Genre Chips, katalog film, dan Bilah Navigasi Melayang.
+</div>
+
+---
+
+### 3. Detail Film, Cast & Ulasan Rating
+
+Menampilkan informasi rinci film, poster overlay, tombol trailer, foto wajah asli para pemain (*Cast*), serta formulir ulasan & rating bintang 1–5.
+
+<div align="center">
 
 ```text
 ================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Utama (Home) & Floating Nav Bar]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Home di sini.*
+[TEMPAT TANGKAPAN LAYAR 3: Detail Film, Cast & Ulasan]
+*Keterangan: Tempatkan gambar screenshot Halaman Detail Film & Ulasan di sini.*
+*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Detail Film" />*
 ================================================================================
 ```
 
-### 5. Panel Side Drawer Filter & Sort
-Menampilkan panel samping untuk memfilter film berdasarkan Urutan, Genre, Tahun Rilis, dan Negara.
+</div>
+
+---
+
+### 4. Profil, Favorit & Pengaturan Bahasa
+
+Menampilkan daftar film favorit tersimpan, pengaturan akun, ubah foto profil (Kamera/Galeri/Preset), serta modal pemilih bahasa (*Multi-Language*).
+
+<div align="center">
 
 ```text
 ================================================================================
-[TEMPAT TANGKAPAN LAYAR: Panel Filter Side Drawer]
-*Keterangan: Tempatkan gambar screenshot tampilan Panel Side Drawer Filter di sini.*
+[TEMPAT TANGKAPAN LAYAR 4: Profil, Favorit & Pengaturan Bahasa]
+*Keterangan: Tempatkan gambar screenshot Halaman Profil & Favorit di sini.*
+*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Profil & Favorit" />*
 ================================================================================
 ```
 
-### 6. Halaman Detail Film (Poster, Trailer & Informasi)
-Menampilkan poster film, tombol trailer YouTube, ringkasan deskripsi, dan tabel informasi film.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Detail Film (Atas & Informasi)]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Detail Film di sini.*
-================================================================================
-```
-
-### 7. Halaman Detail Film (Cast Foto Asli & Form Ulasan)
-Menampilkan foto asli pemain film (Cast) dari Wikipedia dan formulir penilaian rating ulasan.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Detail Film (Cast & Ulasan)]
-*Keterangan: Tempatkan gambar screenshot tampilan Seksi Cast & Ulasan di sini.*
-================================================================================
-```
-
-### 8. Halaman Favorit (Saved Movies)
-Menampilkan daftar film favorit yang telah disimpan oleh akun pengguna aktif.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Favorit / Saved Movies]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Favorit di sini.*
-================================================================================
-```
-
-### 9. Halaman Profil & Pengaturan Akun
-Menampilkan informasi akun, riwayat ulasan, edit username, ubah password, dan tombol keluar.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Profil & Pengaturan Akun]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Profil di sini.*
-================================================================================
-```
-
-### 10. Modal Pilihan Foto Profil (Kamera, Galeri, Preset)
-Menampilkan pilihan sumber foto profil dari Kamera, Galeri HP, atau Preset Avatar Sinematik.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Modal Pilihan Foto Profil]
-*Keterangan: Tempatkan gambar screenshot tampilan Modal BottomSheet Foto Profil di sini.*
-================================================================================
-```
-
-### 11. Modal Pengaturan Bahasa (Multi-Language)
-Menampilkan modal pilihan bahasa (*Bahasa Indonesia, English, 日本語, 한국어*).
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Modal Pengaturan Bahasa]
-*Keterangan: Tempatkan gambar screenshot tampilan Modal Pengaturan Bahasa di sini.*
-================================================================================
-```
-
-### 12. Pop-Up Notifikasi Melayang Atas (Top Toast Banner)
-Menampilkan notifikasi konfirmasi aksi melayang di bagian atas layar (*Top Toast*).
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Top Toast Notification Banner]
-*Keterangan: Tempatkan gambar screenshot Notifikasi Melayang Atas di sini.*
-================================================================================
-```
+</div>
 
 ---
 
 ## 🛠️ Teknologi dan Package
 
-| Teknologi / Package  | Kegunaan |
+| Teknologi / Package | Kegunaan |
 | :--- | :--- |
 | **Flutter SDK** | Framework utama pembangun aplikasi mobile multi-platform. |
 | **Dart** | Bahasa pemrograman aplikasi. |
@@ -162,8 +107,8 @@ Menampilkan notifikasi konfirmasi aksi melayang di bagian atas layar (*Top Toast
 | **`http`** | Mengirimkan permintaan HTTP/REST API ke server. |
 | **`shared_preferences`** | Menyimpan data akun, favorit, ulasan, dan preferensi bahasa secara lokal. |
 | **`image_picker`** | Mengambil foto profil dari Kamera atau Galeri HP. |
-| **`url_launcher`** | Membuka tautan trailer YouTube dan pencarian Google Aktor di browser/aplikasi luar. |
-| **`cupertino_icons`** | Menyediakan ikon estetis gaya iOS/Material. |
+| **`url_launcher`** | Membuka trailer YouTube dan pencarian Google Aktor di luar aplikasi. |
+| **`cupertino_icons`** | Menyediakan ikon estetis antarmuka. |
 
 ---
 
@@ -198,8 +143,6 @@ UAS/
 │       ├── language_store.dart     # Pengelolaan terjemahan multi-bahasa real-time
 │       ├── movie_review_store.dart # Pengelolaan ulasan & rating bintang lokal
 │       └── user_auth_store.dart   # Pengelolaan autentikasi & sesi profil akun
-├── test/
-│   └── widget_test.dart# Pengujian otomatis widget aplikasi
 ├── Laporan_Praktikum_MOVIEVERSE.docx # Berkas Laporan Praktikum Format Word
 └── pubspec.yaml        # Konfigurasi dependensi dan aset proyek
 ```
@@ -210,63 +153,32 @@ UAS/
 
 ### 1. Persiapan Perangkat
 Pastikan perangkat pengembangan Anda telah memiliki:
-- Flutter SDK.
-- Dart SDK yang sesuai dengan versi Flutter.
+- Flutter SDK & Dart SDK.
 - Android Studio atau Visual Studio Code.
-- Android Emulator atau perangkat Android fisik untuk menjalankan aplikasi.
+- Android Emulator atau perangkat HP Android fisik.
 - Git.
 
 ### 2. Kloning Repositori
-Buka terminal, kemudian jalankan perintah berikut:
 ```bash
 git clone https://github.com/Karina-Ana/UAS_MOVIEVERSE.git
-```
-Masuk ke direktori proyek:
-```bash
 cd UAS_MOVIEVERSE
 ```
 
 ### 3. Instal Dependensi
-Jalankan perintah berikut untuk mengunduh package yang dibutuhkan:
 ```bash
 flutter pub get
 ```
 
-### 4. Periksa Konfigurasi Flutter
-Pastikan instalasi Flutter telah siap:
-```bash
-flutter doctor
-```
-
-### 5. Jalankan Aplikasi
-Hubungkan perangkat Android atau nyalakan emulator, lalu jalankan:
+### 4. Jalankan Aplikasi
 ```bash
 flutter run
 ```
 
-### 6. Build APK Debug (Opsional)
-Untuk membuat berkas APK installer pada perangkat Android, jalankan:
+### 5. Build APK Debug (Opsional)
 ```bash
 flutter build apk --debug --android-skip-build-dependency-validation
 ```
-Berkas APK installer tersedia di:
-```text
-build/app/outputs/flutter-apk/app-debug.apk
-```
-
----
-
-## 📱 Penggunaan Aplikasi
-
-1. **Buka Aplikasi MOVIEVERSE**: Nikmati Splash Screen animasi logo MOVIEVERSE.
-2. **Masuk / Daftar Akun**: Masuk dengan akun Anda atau daftar akun baru di halaman Register.
-3. **Eksplorasi Katalog**: Jelajahi Hero Carousel Banner film unggulan dan rilis terbaru di halaman Home.
-4. **Filter & Pencarian**: Gunakan Quick Genre Chips atau buka Side Drawer Filter untuk menyaring film berdasarkan Genre, Rating, Tahun (`≤ 2016`), atau Negara Asal.
-5. **Detail Film & Trailer**: Pilih film untuk melihat informasi detail, dan klik tombol **WATCH TRAILER** untuk membuka video trailer di YouTube.
-6. **Cast & Google Search**: Lihat foto wajah asli pemain film dari Wikipedia, lalu klik foto pemain untuk membuka profil lengkap di Google.
-7. **Beri Ulasan & Rating**: Isikan nilai rating 1–5 bintang dan tuliskan komentar ulasan Anda.
-8. **Simpan Favorit**: Tekan ikon Hati untuk menyimpan film favorit ke daftar Favorit per akun Anda.
-9. **Pengaturan Profil & Bahasa**: Buka tab Profil untuk mengganti foto profil (Kamera/Galeri/Preset), mengubah password, atau mengganti Bahasa aplikasi (*Indonesia, English, 日本語, 한국어*).
+Berkas APK installer tersedia di: `build/app/outputs/flutter-apk/app-debug.apk`
 
 ---
 
