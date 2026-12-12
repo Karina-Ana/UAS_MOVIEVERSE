@@ -30,13 +30,8 @@ Menampilkan halaman pembuka (*Splash Screen*) dengan logo animasi MOVIEVERSE ser
 
 <div align="center">
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR 1: Autentikasi & Splash Screen]
-*Keterangan: Tempatkan gambar screenshot Splash Screen / Login / Register di sini.*
-*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Autentikasi" />*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-09 at 19 28 14" src="https://github.com/user-attachments/assets/c7838cd9-a8c5-439e-9119-8cf39b2383b3" />
+
 
 </div>
 
@@ -48,13 +43,8 @@ Menampilkan Hero Carousel Banner film unggulan, chip genre cepat, katalog film, 
 
 <div align="center">
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR 2: Halaman Utama (Home) & Panel Filter]
-*Keterangan: Tempatkan gambar screenshot Halaman Home & Side Drawer Filter di sini.*
-*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Home & Filter" />*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-12 at 17 44 48 (1)" src="https://github.com/user-attachments/assets/8693145b-a101-469f-8958-8b84174dc1b9" />
+
 
 </div>
 
@@ -66,13 +56,8 @@ Menampilkan informasi rinci film, poster overlay, tombol trailer, foto wajah asl
 
 <div align="center">
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR 3: Detail Film, Cast & Ulasan]
-*Keterangan: Tempatkan gambar screenshot Halaman Detail Film & Ulasan di sini.*
-*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Detail Film" />*
-================================================================================
-```
+<img width="253" height="1600" alt="WhatsApp Image 2026-12-12 at 20 46 30" src="https://github.com/user-attachments/assets/a5d37299-e8e6-4fba-94e1-5409dcf04411" />
+
 
 </div>
 
@@ -84,13 +69,9 @@ Menampilkan daftar film favorit tersimpan, pengaturan akun, ubah foto profil (Ka
 
 <div align="center">
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR 4: Profil, Favorit & Pengaturan Bahasa]
-*Keterangan: Tempatkan gambar screenshot Halaman Profil & Favorit di sini.*
-*Gunakan tag ukuran: <img src="URL_GAMBAR" width="220" alt="Profil & Favorit" />*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-12 at 17 44 48" src="https://github.com/user-attachments/assets/2c6de6fe-8979-4414-84d0-5c91c4541ddc" />
+<img width="489" height="1599" alt="WhatsApp Image 2026-12-12 at 20 44 22" src="https://github.com/user-attachments/assets/82938883-421f-40f4-ad6e-e9e4229f9db0" />
+
 
 </div>
 
