@@ -32,12 +32,8 @@
 ### 1. Halaman Splash Screen
 Menampilkan logo animasi resmi MOVIEVERSE saat aplikasi pertama kali dijalankan.
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Splash Screen & Logo MOVIEVERSE]
-*Keterangan: Tempatkan gambar screenshot tampilan Splash Screen di sini.*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-09 at 19 20 41" src="https://github.com/user-attachments/assets/e3ddaa33-df48-49c5-9d30-14133c02c2d1" />
+
 
 ### 2. Halaman Login (Masuk Akun)
 Menampilkan formulir masuk akun dengan isian Email/Username dan Password.
@@ -272,7 +268,7 @@ build/app/outputs/flutter-apk/app-debug.apk
 
 ## 🎓 Informasi Proyek
 
-- **Nama Aplikasi:** MOVIEVERSE (UAS Edition)
+- **Nama Aplikasi:** MOVIEVERSE (UAS)
 - **Jenis Aplikasi:** Katalog, Informasi, & Ulasan Film Mobile
 - **Target Platform:** Android
 - **Framework:** Flutter
