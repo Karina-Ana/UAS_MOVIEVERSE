@@ -35,115 +35,36 @@ Menampilkan logo animasi resmi MOVIEVERSE saat aplikasi pertama kali dijalankan.
 <img width="714" height="1599" alt="WhatsApp Image 2026-12-09 at 19 20 41" src="https://github.com/user-attachments/assets/e3ddaa33-df48-49c5-9d30-14133c02c2d1" />
 
 
-### 2. Halaman Login (Masuk Akun)
+### 2. Halaman Login dan Registrasi
 Menampilkan formulir masuk akun dengan isian Email/Username dan Password.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Login / Masuk Akun]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Login di sini.*
-================================================================================
-```
-
-### 3. Halaman Registrasi (Daftar Akun Baru)
 Menampilkan formulir pendaftaran akun baru dengan validasi isian data pengguna.
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Registrasi Akun Baru]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Register di sini.*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-09 at 19 28 14" src="https://github.com/user-attachments/assets/911043fc-59e1-4429-8ef5-f3fe1f3d4720" />
+
+
 
 ### 4. Halaman Utama (Home) & Floating Nav Bar
 Menampilkan Hero Banner Carousel, Quick Genre Chips, katalog film, dan Bilah Navigasi Melayang.
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Utama (Home) & Floating Nav Bar]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Home di sini.*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-12 at 17 44 48 (1)" src="https://github.com/user-attachments/assets/a42f0c55-7267-4d67-a5a0-6069373b758c" />
 
-### 5. Panel Side Drawer Filter & Sort
-Menampilkan panel samping untuk memfilter film berdasarkan Urutan, Genre, Tahun Rilis, dan Negara.
+### 6. Halaman Detail Film 
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Panel Filter Side Drawer]
-*Keterangan: Tempatkan gambar screenshot tampilan Panel Side Drawer Filter di sini.*
-================================================================================
-```
 
-### 6. Halaman Detail Film (Poster, Trailer & Informasi)
-Menampilkan poster film, tombol trailer YouTube, ringkasan deskripsi, dan tabel informasi film.
+<img width="253" height="1600" alt="WhatsApp Image 2026-12-12 at 20 46 30" src="https://github.com/user-attachments/assets/d400fed7-90c0-4559-8042-2bef87f7aec5" />
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Detail Film (Atas & Informasi)]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Detail Film di sini.*
-================================================================================
-```
 
-### 7. Halaman Detail Film (Cast Foto Asli & Form Ulasan)
-Menampilkan foto asli pemain film (Cast) dari Wikipedia dan formulir penilaian rating ulasan.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Detail Film (Cast & Ulasan)]
-*Keterangan: Tempatkan gambar screenshot tampilan Seksi Cast & Ulasan di sini.*
-================================================================================
-```
 
 ### 8. Halaman Favorit (Saved Movies)
 Menampilkan daftar film favorit yang telah disimpan oleh akun pengguna aktif.
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Favorit / Saved Movies]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Favorit di sini.*
-================================================================================
-```
+<img width="714" height="1599" alt="WhatsApp Image 2026-12-12 at 17 44 48" src="https://github.com/user-attachments/assets/398219aa-d9b5-4fd2-ac84-98b579397c84" />
+
 
 ### 9. Halaman Profil & Pengaturan Akun
 Menampilkan informasi akun, riwayat ulasan, edit username, ubah password, dan tombol keluar.
 
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Halaman Profil & Pengaturan Akun]
-*Keterangan: Tempatkan gambar screenshot tampilan Halaman Profil di sini.*
-================================================================================
-```
-
-### 10. Modal Pilihan Foto Profil (Kamera, Galeri, Preset)
-Menampilkan pilihan sumber foto profil dari Kamera, Galeri HP, atau Preset Avatar Sinematik.
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Modal Pilihan Foto Profil]
-*Keterangan: Tempatkan gambar screenshot tampilan Modal BottomSheet Foto Profil di sini.*
-================================================================================
-```
-
-### 11. Modal Pengaturan Bahasa (Multi-Language)
-Menampilkan modal pilihan bahasa (*Bahasa Indonesia, English, 日本語, 한국어*).
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Modal Pengaturan Bahasa]
-*Keterangan: Tempatkan gambar screenshot tampilan Modal Pengaturan Bahasa di sini.*
-================================================================================
-```
-
-### 12. Pop-Up Notifikasi Melayang Atas (Top Toast Banner)
-Menampilkan notifikasi konfirmasi aksi melayang di bagian atas layar (*Top Toast*).
-
-```text
-================================================================================
-[TEMPAT TANGKAPAN LAYAR: Top Toast Notification Banner]
-*Keterangan: Tempatkan gambar screenshot Notifikasi Melayang Atas di sini.*
-================================================================================
-```
+<img width="489" height="1599" alt="WhatsApp Image 2026-12-12 at 20 44 22" src="https://github.com/user-attachments/assets/9f08ff2d-7ed8-4a42-9261-aee3cf61627a" />
 
 ---
 
